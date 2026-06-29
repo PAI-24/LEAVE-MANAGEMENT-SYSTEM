@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Leave Management System - NIIS College</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            min-height: 100vh;
+        }
+        .header {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            color: #1e3c72;
+        }
+        .header span {
+            color: #ff9800;
+        }
+        .college-name {
+            color: #555;
+            margin-top: 5px;
+            font-size: 14px;
+        }
+        .contact-bar {
+            background: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            font-size: 14px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+        .btn {
+            padding: 12px 30px;
+            font-size: 16px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn-student { background: #4CAF50; }
+        .btn-teacher { background: #2196F3; }
+        .btn-admin { background: #ff9800; }
+        .btn-register { background: #9C27B0; }
+        .btn-register-teacher { background: #3F51B5; }
+        .btn:hover { transform: translateY(-3px); }
+        .main-content {
+            display: flex;
+            gap: 30px;
+            padding: 40px 50px;
+            background: #f0f2f5;
+            flex-wrap: wrap;
+        }
+        .notice-board, .events, .holidays {
+            flex: 1;
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .notice-board h3 { background: #e74c3c; color: white; padding: 10px; border-radius: 10px; margin-bottom: 20px; text-align: center; }
+        .events h3 { background: #2196F3; color: white; padding: 10px; border-radius: 10px; margin-bottom: 20px; text-align: center; }
+        .holidays h3 { background: #ff9800; color: white; padding: 10px; border-radius: 10px; margin-bottom: 20px; text-align: center; }
+        .notice-list, .event-list, .holiday-list { list-style: none; }
+        .notice-list li, .event-list li, .holiday-list li {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 60px 20px;
+            background: white;
+            flex-wrap: wrap;
+        }
+        .feature {
+            text-align: center;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .feature h3 { margin: 15px 0; color: #333; }
+        .feature p { color: #666; font-size: 14px; }
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        footer p { margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Online <span>Leave Management</span> System</h1>
+        <p class="college-name">NIIS College, Khurda, Bhubaneswar</p>
+    </div>
+
+    <div class="contact-bar">
+        <span>Phone: 7205551827</span>
+        <span>Email: collage9339@gmail.com</span>
+        <span>Address: Khurda, Bhubaneswar</span>
+    </div>
+
+    <div class="hero">
+        <h2>Welcome to NIIS College</h2>
+        <p>Leave Management Portal | Apply | Approve | Track</p>
+        
+        <div class="btn-group">
+            <a href="student_login.php" class="btn btn-student">Student Login</a>
+            <a href="teacher_login.php" class="btn btn-teacher">Teacher Login</a>
+            <a href="admin_login.php" class="btn btn-admin">Admin Login</a>
+        </div>
+
+        <div class="btn-group">
+            <a href="student_register.php" class="btn btn-register">Student Registration</a>
+            <a href="teacher_register.php" class="btn btn-register-teacher">Teacher Registration</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="notice-board">
+            <h3>NOTICE BOARD</h3>
+            <ul class="notice-list">
+                <li>Exam schedule released for 2026</li>
+                <li>College fest on 15th June 2026</li>
+                <li>Last date to submit assignments: 30th May</li>
+                <li>Library timing changed from 9 AM to 7 PM</li>
+                <li>Scholarship applications open until 10th June</li>
+            </ul>
+        </div>
+        <div class="events">
+            <h3>UPCOMING EVENTS</h3>
+            <ul class="event-list">
+                <li>Technical Fest - 25th May 2026</li>
+                <li>Sports Day - 30th May 2026</li>
+                <li>Guest Lecture on AI - 5th June 2026</li>
+                <li>Annual Day - 20th June 2026</li>
+                <li>Workshop on Web Development - 25th June</li>
+            </ul>
+        </div>
+        <div class="holidays">
+            <h3>UPCOMING HOLIDAYS</h3>
+            <ul class="holiday-list">
+                <li>Eid-ul-Fitr - 20th May 2026</li>
+                <li>Summer Break - 1st to 15th June</li>
+                <li>Independence Day - 15th August 2026</li>
+                <li>Ganesh Chaturthi - 10th September 2026</li>
+                <li>Diwali Break - 20th to 25th October</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature">
+            <h2>📝</h2>
+            <h3>Apply Leave</h3>
+            <p>Students can easily apply for leave online</p>
+        </div>
+        <div class="feature">
+            <h2>✅</h2>
+            <h3>Approve/Reject</h3>
+            <p>Teachers can approve or reject leave requests</p>
+        </div>
+        <div class="feature">
+            <h2>📊</h2>
+            <h3>Track Status</h3>
+            <p>Real-time leave status tracking</p>
+        </div>
+        <div class="feature">
+            <h2>📜</h2>
+            <h3>Leave History</h3>
+            <p>View all past leave applications</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Online Leave Management System | NIIS College, Khurda, Bhubaneswar</p>
+        <p>Developed by PRISM POWER</p>
+    </footer>
+
+</body>
+</html>
